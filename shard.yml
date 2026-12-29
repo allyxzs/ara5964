@@ -1,0 +1,10 @@
+name: ara5964
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fish Farming & Ponds Curator — Feed and stocking density calculator (ARA 5964, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5964:
+    main: src/main.cr
