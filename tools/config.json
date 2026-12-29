@@ -1,0 +1,33 @@
+{
+ "n": 5964,
+ "name": "Fish Farming & Ponds Curator",
+ "function": "Feed and stocking density calculator",
+ "palette": "#a4f0c0",
+ "layout": "barn",
+ "port": 59640,
+ "defaults": [
+  54.0,
+  13.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  40.5,
+  5.06,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (pond tasks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 70 q22-26 52-26 q30 0 42 26 q-12 24-42 24 q-30 0-52-24 Z\" fill=\"none\" stroke=\"#a4f0c0\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"84\" cy=\"64\" r=\"4\" fill=\"#a4f0c0\"/><path d=\"M14 70 L34 52 M14 70 L34 88 M18 104 q14-8 28 0 q14 8 28 0 q14-8 28 0\" fill=\"none\" stroke=\"#a4f0c0\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
